@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Malingaray</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+<header><nav>
+  <span class="brand">Malingaray</span>
+  <a href="index.html" data-p="home">Home</a>
+  <a href="resume.html" data-p="resume">Resume</a>
+  <a href="biodata.html" data-p="biodata">Bio-data</a>
+  <a href="contact.html" data-p="contact">Contact</a>
+  <button id="theme" type="button">Theme</button>
+</nav></header>
+<main>
+<section class="card">
+  <div class="hero">
+    <img class="avatar" src="photo1.jpeg" alt="Malingaray">
+    <div>
+      <h2>Get in touch</h2>
+      <p class="muted">Email: malingaray098@gmail.com &middot; Phone: 9036923837</p>
+    </div>
+  </div>
+  <label for="n">Name</label><input id="n" type="text"><div class="err" data-e="n"></div>
+  <label for="e">Email</label><input id="e" type="email"><div class="err" data-e="e"></div>
+  <label for="m">Message</label><textarea id="m" rows="5"></textarea><div class="err" data-e="m"></div>
+  <button class="btn" id="send" type="button">Send message</button>
+  <div id="ok">Thank you! Your message has been validated. (Demo only - no email is sent.)</div>
+</section>
+</main>
+<footer>&copy; <span id="yr"></span> Malingaray &middot; Built with HTML, CSS &amp; jQuery</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
